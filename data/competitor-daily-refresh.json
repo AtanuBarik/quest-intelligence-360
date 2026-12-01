@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T12:05:41Z",
+  "generated_at": "2026-12-01T19:46:21Z",
   "refresh_cadence": "daily",
   "change_policy": "Per-competitor last_updated_at changes only when normalized monitored information changes.",
   "processing": "Deterministic public-web extraction; no paid LLM/API key required.",
   "changed_competitors": [
-    "neogenomics"
+    "pathgroup"
   ],
   "competitors": [
     {
       "id": "quest",
       "name": "Quest Diagnostics",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "Quest Diagnostics serves half the physicians and hospitals in the United States and one in three American adults each year, and our nearly 57,000 employees work together to deliver diagnostic insights that inspire…"
@@ -100,7 +100,7 @@
     {
       "id": "labcorp",
       "name": "Labcorp",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "The company's nearly 71,000 employees serve clients in approximately 100 countries, provided support for more than 85% of the new drugs and therapeutic products approved by the FDA in 2025 and performed more than 750…"
@@ -164,7 +164,7 @@
     {
       "id": "arup",
       "name": "ARUP Laboratories",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -253,7 +253,7 @@
     {
       "id": "mayo",
       "name": "Mayo Clinic Laboratories",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [
@@ -326,7 +326,7 @@
     {
       "id": "bioreference",
       "name": "BioReference Health",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -408,7 +408,7 @@
     {
       "id": "sonic",
       "name": "Sonic Healthcare USA",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -489,7 +489,7 @@
     {
       "id": "cleveland",
       "name": "Cleveland Clinic Laboratories",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -578,7 +578,7 @@
     {
       "id": "neogenomics",
       "name": "NeoGenomics Laboratories",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -634,7 +634,7 @@
       "errors": [],
       "content_hash": "080741696d98930fa484fbae887fac77b598e8033dbe52adbc286d10cf74edf9",
       "last_updated_at": "2026-11-30T12:05:41Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -656,7 +656,7 @@
     {
       "id": "eurofins",
       "name": "Eurofins",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -734,7 +734,7 @@
     {
       "id": "guardant",
       "name": "Guardant Health",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -790,7 +790,7 @@
     {
       "id": "natera",
       "name": "Natera",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -857,7 +857,7 @@
     {
       "id": "exact",
       "name": "Exact Sciences (Abbott)",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -917,7 +917,7 @@
     {
       "id": "pathgroup",
       "name": "PathGroup",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -929,7 +929,6 @@
         "BOSTON and NASHVILLE – Vistapath, a leader in pathology automation and AI-driven laboratory solutions, announced that PathGroup will expand its deployment of the Sentinel AI-powered grossing platform to its two Dermatopathology Centers of Excellence: DermPathGroup in Birmingham, AL and Atlanta Dermatopathology (ADPA)…",
         "Combined with the doctor’s knowledge of a patient’s medical history, PathGroup’s team of specialists provides the most comprehensive diagnostic information from which to determine a course of treatment",
         "Fast, accurate, clinical pathology services.",
-        "Fasting Before a Blood Test: What to Know Before Visiting a Patient Service Center",
         "Guardant Health Announces Partnership with PathGroup Bringing Shield Blood Test to 250+ Hospitals and Health Systems in 25 States",
         "HAMBURG, GERMANY, November 11, — Mindpeak, a global pioneer in AI-powered pathology solutions, today announced a strategic collaboration with PathGroup, a premier provider of anatomic, clinical, molecular and digital pathology services.",
         "Hematology and Molecular Oncology",
@@ -941,7 +940,8 @@
         "PathGroup Expands Partnership With Vistapath to its Two Dermatopathology Centers of Excellence",
         "PathGroup Partners with Vistapath to Advance Laboratory Precision and Efficiency with AI-Powered Grossing",
         "PathGroup is a physician-led, patient-focused organization providing a wide range of anatomic, clinical, and molecular services to hospitals, multi-specialty groups, surgery centers and physician offices since our founding in 1965.",
-        "PathGroup is an industry leader in the rapidly evolving quest to identify and understand disease at the genetic level."
+        "PathGroup is an industry leader in the rapidly evolving quest to identify and understand disease at the genetic level.",
+        "PathGroup is one of the country’s largest providers of comprehensive women’s health laboratory services."
       ],
       "source_status": [
         {
@@ -982,9 +982,9 @@
         }
       ],
       "errors": [],
-      "content_hash": "c9e6e4802f8337ba1be7dc4fa72ec3ac7de354a3176016b6cfb691878564ba63",
-      "last_updated_at": "2026-11-22T10:07:19Z",
-      "change_detected": false,
+      "content_hash": "efb8a2c5d190cd0412220d299f036b5f992eaa506d4cc22c461bb125b90044cb",
+      "last_updated_at": "2026-12-01T19:46:21Z",
+      "change_detected": true,
       "changes": {
         "added": [],
         "removed": [],
@@ -1006,7 +1006,7 @@
     {
       "id": "healthtrackrx",
       "name": "HealthTrackRx",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -1085,7 +1085,7 @@
     {
       "id": "tempus",
       "name": "Tempus AI",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -1134,7 +1134,7 @@
     {
       "id": "genedx",
       "name": "GeneDx",
-      "last_checked_at": "2026-11-30T12:05:41Z",
+      "last_checked_at": "2026-12-01T19:46:21Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
