@@ -1,12 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T17:08:33Z",
+  "generated_at": "2026-12-11T18:32:56Z",
   "refresh_cadence": "daily",
   "change_policy": "Per-competitor last_updated_at changes only when normalized monitored information changes.",
   "processing": "Deterministic public-web extraction; no paid LLM/API key required.",
   "changed_competitors": [
-    "cleveland",
-    "neogenomics",
     "natera",
     "exact"
   ],
@@ -14,7 +12,7 @@
     {
       "id": "quest",
       "name": "Quest Diagnostics",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "Quest Diagnostics serves half the physicians and hospitals in the United States and one in three American adults each year, and our nearly 57,000 employees work together to deliver diagnostic insights that inspire…"
@@ -103,7 +101,7 @@
     {
       "id": "labcorp",
       "name": "Labcorp",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "The company's nearly 71,000 employees serve clients in approximately 100 countries, provided support for more than 85% of the new drugs and therapeutic products approved by the FDA in 2025 and performed more than 750…"
@@ -167,7 +165,7 @@
     {
       "id": "arup",
       "name": "ARUP Laboratories",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -256,7 +254,7 @@
     {
       "id": "mayo",
       "name": "Mayo Clinic Laboratories",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [
@@ -329,7 +327,7 @@
     {
       "id": "bioreference",
       "name": "BioReference Health",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -421,7 +419,7 @@
     {
       "id": "sonic",
       "name": "Sonic Healthcare USA",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -502,7 +500,7 @@
     {
       "id": "cleveland",
       "name": "Cleveland Clinic Laboratories",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -569,7 +567,7 @@
       "errors": [],
       "content_hash": "f4f8e47e31ed317e2aed3cdf405665c7b0b90967a9f7ffc272dc01cbd67b5c88",
       "last_updated_at": "2026-12-10T17:08:33Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -591,7 +589,7 @@
     {
       "id": "neogenomics",
       "name": "NeoGenomics Laboratories",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -649,7 +647,7 @@
       "errors": [],
       "content_hash": "f8e127decf9bb76b2f5e9f64f1035e8783f9baeb3a5d5acf8b50394fe65633e9",
       "last_updated_at": "2026-12-10T17:08:33Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -671,7 +669,7 @@
     {
       "id": "eurofins",
       "name": "Eurofins",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -749,7 +747,7 @@
     {
       "id": "guardant",
       "name": "Guardant Health",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -805,11 +803,29 @@
     {
       "id": "natera",
       "name": "Natera",
-      "last_checked_at": "2026-12-10T17:08:33Z",
-      "refresh_status": "partial",
+      "last_checked_at": "2026-12-11T18:32:56Z",
+      "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
       "official_signals": [
+        "Explore clinical studies evaluating our tests across disease areas",
+        "Genetic Information Sessions",
+        "Genetic insights from preconception through pregnancy",
+        "Genetic insights to aid diagnosis and inform disease management",
+        "Genetic insights to help diagnose and manage chronic kidney disease",
+        "Genetic screening and insights from preconception through pregnancy",
+        "Genetic testing that helps you make more informed decisions about your health.",
+        "Genomic insights to accelerate research and drug development.",
+        "HLTH 2026 Names Natera Best-in-Class Winner in Cancer, Screening & Early Detection",
+        "Identify the cause of complex or undiagnosed conditions through genetic testing",
+        "Learn how the definitive MRD platform can support your program.",
+        "Medicare Expands Coverage for Signatera™ MRD Test in Hepatocellular Carcinoma",
+        "Natera Announces Clinical Collaboration with Incyte on Interventional Phase II Study in Colorectal Cancer",
+        "Natera Shares Real-World Analyses and Data at ASN Kidney Week 2026, Highlighting the Critical Need for Genetic Testing with Renasight™",
+        "Natera and KSQ Therapeutics Collaborate on Phase I/II KSQ-004EX Study, Leveraging Natera’s Signatera™ Test for Treatment Response Monitoring",
+        "Science-driven genetic testing to help inform important health care decisions.",
+        "Signatera™ Genome with Phased and Structural Variants Highlighted in ESMO Presidential Symposium, Supporting the Critical Role of MRD-Guided Treatment in Bladder Cancer",
+        "Signatera™ in Head and Neck Cancer: Three New Publications Demonstrate Strong Clinical Performance and Actionability",
         "The tests described have been developed and their performance characteristics determined by the CLIA-certified laboratory performing the test.",
         "The tests have not been cleared or approved by the US Food and Drug Administration (FDA)."
       ],
@@ -818,9 +834,19 @@
           "label": "Natera news",
           "url": "https://www.natera.com/company/news/",
           "kind": "news",
-          "status": "error",
-          "error": "Unable to fetch https://www.natera.com/company/news/: HTTP Error 403: Forbidden",
-          "signals": []
+          "status": "ok",
+          "signals": [
+            "Genetic testing that helps you make more informed decisions about your health.",
+            "Genetic insights from preconception through pregnancy",
+            "Genetic insights to help diagnose and manage chronic kidney disease",
+            "Genetic Information Sessions",
+            "Science-driven genetic testing to help inform important health care decisions.",
+            "Genetic screening and insights from preconception through pregnancy",
+            "Genetic insights to aid diagnosis and inform disease management",
+            "Identify the cause of complex or undiagnosed conditions through genetic testing",
+            "Genomic insights to accelerate research and drug development.",
+            "Learn how the definitive MRD platform can support your program."
+          ]
         },
         {
           "label": "Natera investor news",
@@ -833,11 +859,9 @@
           ]
         }
       ],
-      "errors": [
-        "Unable to fetch https://www.natera.com/company/news/: HTTP Error 403: Forbidden"
-      ],
-      "content_hash": "0ed28f0826abd6af577db9f29b70c11f0eae082441274d15a2574664e721c1dd",
-      "last_updated_at": "2026-12-10T17:08:33Z",
+      "errors": [],
+      "content_hash": "8321b06dd5ebb678b2aa4811f0733e3ab1e5c332a62608d3eba9a48898525b67",
+      "last_updated_at": "2026-12-11T18:32:56Z",
       "change_detected": true,
       "changes": {
         "added": [],
@@ -860,18 +884,17 @@
     {
       "id": "exact",
       "name": "Exact Sciences (Abbott)",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
       "official_signals": [
-        "Exact Sciences Launches the Cologuard Plus™ Test, Transforming Colorectal Cancer Screening",
-        "Expanded Clinical Validation of the Oncodetect™ Test",
-        "Find out how our scientific rigor, quality standards, and development of future tests make us a leader in cancer testing and treatment guidance.",
-        "Insights from the Alpha-CORRECT clinical validation study",
-        "Oncotype DX Breast DCIS Score® test",
-        "Oncotype DX Breast Recurrence Score® test",
-        "Oncotype DX Colon Recurrence Score® test"
+        "Exact Sciences Announces First Participant Enrolled in the CRANE Study, a Multi-Cancer Early Detection Clinical Evaluation in Japan",
+        "Not all CRC screening tests are created equal – your choice could have a big impact",
+        "Oncotype DX Breast DCIS Score ® test",
+        "Oncotype DX Breast Recurrence Score ® test",
+        "Oncotype DX Breast Recurrence Score® Test Surpasses 2 Million Patients Worldwide",
+        "Oncotype DX Colon Recurrence Score ® test"
       ],
       "source_status": [
         {
@@ -880,13 +903,12 @@
           "kind": "news",
           "status": "ok",
           "signals": [
-            "Exact Sciences Launches the Cologuard Plus™ Test, Transforming Colorectal Cancer Screening",
-            "Oncotype DX Breast DCIS Score® test",
-            "Oncotype DX Breast Recurrence Score® test",
-            "Oncotype DX Colon Recurrence Score® test",
-            "Find out how our scientific rigor, quality standards, and development of future tests make us a leader in cancer testing and treatment guidance.",
-            "Insights from the Alpha-CORRECT clinical validation study",
-            "Expanded Clinical Validation of the Oncodetect™ Test"
+            "Not all CRC screening tests are created equal – your choice could have a big impact",
+            "Oncotype DX Breast Recurrence Score® Test Surpasses 2 Million Patients Worldwide",
+            "Exact Sciences Announces First Participant Enrolled in the CRANE Study, a Multi-Cancer Early Detection Clinical Evaluation in Japan",
+            "Oncotype DX Breast DCIS Score ® test",
+            "Oncotype DX Breast Recurrence Score ® test",
+            "Oncotype DX Colon Recurrence Score ® test"
           ]
         },
         {
@@ -898,8 +920,8 @@
         }
       ],
       "errors": [],
-      "content_hash": "3d04c810225721e2cbd42a52c4ce58154d856c02182fc5c1ea44d2ad1d819b11",
-      "last_updated_at": "2026-12-10T17:08:33Z",
+      "content_hash": "f71357058b6b749fb772cf8c619794b42a03e9d8789e28c495fda40797d26e76",
+      "last_updated_at": "2026-12-11T18:32:56Z",
       "change_detected": true,
       "changes": {
         "added": [],
@@ -922,7 +944,7 @@
     {
       "id": "pathgroup",
       "name": "PathGroup",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -1011,7 +1033,7 @@
     {
       "id": "healthtrackrx",
       "name": "HealthTrackRx",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -1090,7 +1112,7 @@
     {
       "id": "tempus",
       "name": "Tempus AI",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -1143,7 +1165,7 @@
     {
       "id": "genedx",
       "name": "GeneDx",
-      "last_checked_at": "2026-12-10T17:08:33Z",
+      "last_checked_at": "2026-12-11T18:32:56Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
