@@ -1,20 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T21:59:37Z",
+  "generated_at": "2026-12-16T13:40:30Z",
   "refresh_cadence": "daily",
   "change_policy": "Per-competitor last_updated_at changes only when normalized monitored information changes.",
   "processing": "Deterministic public-web extraction; no paid LLM/API key required.",
   "changed_competitors": [
-    "cleveland",
-    "exact",
-    "pathgroup",
-    "tempus"
+    "natera"
   ],
   "competitors": [
     {
       "id": "quest",
       "name": "Quest Diagnostics",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "Quest Diagnostics serves half the physicians and hospitals in the United States and one in three American adults each year, and our nearly 57,000 employees work together to deliver diagnostic insights that inspire…"
@@ -103,7 +100,7 @@
     {
       "id": "labcorp",
       "name": "Labcorp",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "The company's nearly 71,000 employees serve clients in approximately 100 countries, provided support for more than 85% of the new drugs and therapeutic products approved by the FDA in 2025 and performed more than 750…"
@@ -167,7 +164,7 @@
     {
       "id": "arup",
       "name": "ARUP Laboratories",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -256,7 +253,7 @@
     {
       "id": "mayo",
       "name": "Mayo Clinic Laboratories",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [
@@ -329,7 +326,7 @@
     {
       "id": "bioreference",
       "name": "BioReference Health",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -421,7 +418,7 @@
     {
       "id": "sonic",
       "name": "Sonic Healthcare USA",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -502,7 +499,7 @@
     {
       "id": "cleveland",
       "name": "Cleveland Clinic Laboratories",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -555,7 +552,7 @@
       ],
       "content_hash": "8edc0d49eaf3f35f770617db6e5755f63ec15b913a6ba3869d87be4414be3af0",
       "last_updated_at": "2026-12-15T21:59:37Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -577,7 +574,7 @@
     {
       "id": "neogenomics",
       "name": "NeoGenomics Laboratories",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -657,7 +654,7 @@
     {
       "id": "eurofins",
       "name": "Eurofins",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -735,7 +732,7 @@
     {
       "id": "guardant",
       "name": "Guardant Health",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -791,7 +788,7 @@
     {
       "id": "natera",
       "name": "Natera",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -809,8 +806,8 @@
         "Learn how the definitive MRD platform can support your program.",
         "Medicare Expands Coverage for Signatera™ MRD Test in Hepatocellular Carcinoma",
         "Natera Announces Clinical Collaboration with Incyte on Interventional Phase II Study in Colorectal Cancer",
-        "Natera Shares Real-World Analyses and Data at ASN Kidney Week 2026, Highlighting the Critical Need for Genetic Testing with Renasight™",
         "Natera and KSQ Therapeutics Collaborate on Phase I/II KSQ-004EX Study, Leveraging Natera’s Signatera™ Test for Treatment Response Monitoring",
+        "Natera’s ASH Program Adds to Growing Evidence on MRD Utility in Lymphoma",
         "Science-driven genetic testing to help inform important health care decisions.",
         "Signatera™ Genome with Phased and Structural Variants Highlighted in ESMO Presidential Symposium, Supporting the Critical Role of MRD-Guided Treatment in Bladder Cancer",
         "Signatera™ in Head and Neck Cancer: Three New Publications Demonstrate Strong Clinical Performance and Actionability",
@@ -848,9 +845,9 @@
         }
       ],
       "errors": [],
-      "content_hash": "8321b06dd5ebb678b2aa4811f0733e3ab1e5c332a62608d3eba9a48898525b67",
-      "last_updated_at": "2026-12-11T18:32:56Z",
-      "change_detected": false,
+      "content_hash": "52e846a515e19ddd1806bc001677d30c9132304d4b5b7f096bcf6c4095ded6f9",
+      "last_updated_at": "2026-12-16T13:40:30Z",
+      "change_detected": true,
       "changes": {
         "added": [],
         "removed": [],
@@ -872,7 +869,7 @@
     {
       "id": "exact",
       "name": "Exact Sciences (Abbott)",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -912,7 +909,7 @@
       "errors": [],
       "content_hash": "3d04c810225721e2cbd42a52c4ce58154d856c02182fc5c1ea44d2ad1d819b11",
       "last_updated_at": "2026-12-15T21:59:37Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -934,7 +931,7 @@
     {
       "id": "pathgroup",
       "name": "PathGroup",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -1001,7 +998,7 @@
       "errors": [],
       "content_hash": "13ca8f9f5a536d1b002325983971bf0e31e180999fc2fbfb506ff5fff6d2dc85",
       "last_updated_at": "2026-12-15T21:59:37Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -1023,7 +1020,7 @@
     {
       "id": "healthtrackrx",
       "name": "HealthTrackRx",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -1102,7 +1099,7 @@
     {
       "id": "tempus",
       "name": "Tempus AI",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -1135,7 +1132,7 @@
       ],
       "content_hash": "0676308446801c1b5084369517f8088596f45b1a26bf58f1e293b629e7bd3323",
       "last_updated_at": "2026-12-15T21:59:37Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -1157,7 +1154,7 @@
     {
       "id": "genedx",
       "name": "GeneDx",
-      "last_checked_at": "2026-12-15T21:59:37Z",
+      "last_checked_at": "2026-12-16T13:40:30Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
