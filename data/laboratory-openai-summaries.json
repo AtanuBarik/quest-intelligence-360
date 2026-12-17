@@ -1,8 +1,8 @@
 {
   "provider": "Quest article-summary pipeline",
   "model": "gpt-5-chat-latest",
-  "updated_at": "2026-12-16T12:53:47.873352+00:00",
-  "news_generated_at": "2026-12-16T14:20:17.412002+05:30",
+  "updated_at": "2026-12-17T02:50:31.973680+00:00",
+  "news_generated_at": "2026-12-17T02:54:33.613551+05:30",
   "news_item_count": 507,
   "summary_count": 507,
   "verified_summary_count": 2,
@@ -12760,6 +12760,18 @@
       "company": "Labcorp",
       "category": "Product & Services",
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9Kci1Zbkt0RjBiMHlxN0NtYTh1ODcxYXR1ZHhkMldqb3JDeGtpV0h0ZFNQUGVUeER0YXJNZVdid2JfTkhFQ1pPT1ZpdHZvV2tOMUJZM2dzS0h1N2FnUVZFbzFxcnlZcXFxbWlETGxJSEdFemUxYUdBS05PWGx2bGVXNkVrREhHWFRLQ3NCekRjZUgxRHI0dU91TDZPOUg2Q1F6VEkzbkpsSkRrX0U1Ump3UGdJUnFacHc?oc=5",
+      "verification": "feed_metadata_fallback",
+      "summary_tier": "instant_feed_brief",
+      "content_verified": false
+    },
+    "da0333ab270d62cae05c": {
+      "summary": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B. The item was captured for Quest Diagnostics from PR Newswire and is dated 08 Dec 2026. For Quest monitoring, this is a product or service signal from Quest Diagnostics that may affect portfolio positioning, customer choice or competitive differentiation.",
+      "provider": "Automated feed-grounded brief",
+      "updated_at": "2026-12-08T19:15:45.345728+00:00",
+      "title": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B",
+      "company": "Quest Diagnostics",
+      "category": "Product & Services",
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5",
       "verification": "feed_metadata_fallback",
       "summary_tier": "instant_feed_brief",
       "content_verified": false
