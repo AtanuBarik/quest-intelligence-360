@@ -1,7 +1,7 @@
 {
   "provider": "Quest article-summary pipeline",
   "model": "gpt-5-chat-latest",
-  "updated_at": "2026-12-20T05:50:50.658022+00:00",
+  "updated_at": "2026-12-20T07:06:51.579404+00:00",
   "news_generated_at": "2026-12-20T11:11:36.153068+05:30",
   "news_item_count": 532,
   "summary_count": 532,
