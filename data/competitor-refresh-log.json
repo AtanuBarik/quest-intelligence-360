@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "checked_at": "2026-11-05T09:45:04Z",
-      "competitors_checked": 16,
-      "competitors_changed": [
-        "guardant",
-        "exact",
-        "pathgroup",
-        "healthtrackrx"
-      ],
-      "partial_or_failed": [
-        "labcorp",
-        "mayo",
-        "bioreference",
-        "tempus",
-        "genedx"
-      ]
-    },
-    {
       "checked_at": "2026-11-06T09:42:20Z",
       "competitors_checked": 16,
       "competitors_changed": [
@@ -663,6 +646,21 @@
       "competitors_changed": [
         "bioreference",
         "exact"
+      ],
+      "partial_or_failed": [
+        "quest",
+        "labcorp",
+        "mayo",
+        "bioreference",
+        "tempus",
+        "genedx"
+      ]
+    },
+    {
+      "checked_at": "2026-12-21T09:27:44Z",
+      "competitors_checked": 16,
+      "competitors_changed": [
+        "pathgroup"
       ],
       "partial_or_failed": [
         "quest",
