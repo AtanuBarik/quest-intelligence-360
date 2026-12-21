@@ -1,47 +1,47 @@
 {
-  "last_checked": "2026-12-14T16:01:16Z",
-  "last_material_source_change": "2026-12-14T16:01:16Z",
+  "last_checked": "2026-12-21T07:36:26Z",
+  "last_material_source_change": "2026-12-21T07:36:26Z",
   "changed_source_count": 8,
   "changed_sources": [
     {
       "url": "https://ir.questdiagnostics.com/financial-info/annual-reports/default.aspx",
-      "previous_digest": "4cc7db9e48d8d1550bd25d5a4f493c0661793da636b0cebea4c774dd5f1ab5a5",
-      "digest": "0097862ac26cc1984a53ac09ee6a216d1dba0b592304f84fd28474196a3df234"
+      "previous_digest": "0097862ac26cc1984a53ac09ee6a216d1dba0b592304f84fd28474196a3df234",
+      "digest": "e329c168700c88f4caca5ef62b1be14fe525bcbad1932a880a37b3730465c5d9"
     },
     {
       "url": "https://ir.questdiagnostics.com/events-and-presentations/default.aspx",
-      "previous_digest": "eea811ad8eb86a04e1f351334c1f05050f931e9c8bf0952b3e8d139a0318b61d",
-      "digest": "097b3d839bf6d3180b5cd6f3cd783f2823f83a9a4b47e22ce709428f381b9f11"
+      "previous_digest": "097b3d839bf6d3180b5cd6f3cd783f2823f83a9a4b47e22ce709428f381b9f11",
+      "digest": "ca789c11b4e69c196501f8ad72f6ca951a9dd8313ddb358891d0f8afeb2706f9"
     },
     {
       "url": "https://www.eurofins.com/investors/reports-and-presentations/",
-      "previous_digest": "34abf8e35464abf827e613bebf6997b6179bd6104b8d480a17b8c0dfd419bf3a",
-      "digest": "913e22dac17a26e13ff07bf160f5623e5707cde6f583eaed86682453ae2bfdbe"
+      "previous_digest": "913e22dac17a26e13ff07bf160f5623e5707cde6f583eaed86682453ae2bfdbe",
+      "digest": "63d7cce8bfb9d0b2dbd0771bea9b8154edaaeda7207b8fc609da88c4f1dd297a"
     },
     {
       "url": "https://investor.natera.com/financials/quarterly-results/default.aspx",
-      "previous_digest": "b41977e91a9bf0dfb644c293780c0f1e4a855e0a83017f79cafa54e6d77bcc7d",
-      "digest": "2863d9f5a73e591676e1cd7470709a2922c25b2181550d3dbb7eccd7ea5e37c4"
+      "previous_digest": "2863d9f5a73e591676e1cd7470709a2922c25b2181550d3dbb7eccd7ea5e37c4",
+      "digest": "37790db5c49e9c79e7d6a14235b4566d71870b425734587bacfb22d7deab3da7"
     },
     {
       "url": "https://investors.tempus.com/financials/financial-information",
-      "previous_digest": "cdba062f51ad806d3ce34644712feb3ad15b6693f7e5e15a5008e086bc07254f",
-      "digest": "9be849dd8fdb5fce5833e4430126e5d59947865f70f8afcb8dec57f3bee27cf3"
+      "previous_digest": "9be849dd8fdb5fce5833e4430126e5d59947865f70f8afcb8dec57f3bee27cf3",
+      "digest": "cdfdbe5cd6ac9749d81451d321a792bce87fcfdc132d9560ac52cf46d58a0c24"
     },
     {
       "url": "https://www.eurofins.com/en/media-centre/press-releases/eurofins-agrees-to-acquire-element-materials-technology-s-life-sciences-testing-services-business-in-north-america/",
-      "previous_digest": "0615331e9a168bd042c4a6102cca881aeb7ed7564542f017ff08eaa0ab178073",
-      "digest": "3346ad9de92df1f01e1a4561435b2a01ccdc30b9c6ee7b714c9d26556c9366c8"
+      "previous_digest": "3346ad9de92df1f01e1a4561435b2a01ccdc30b9c6ee7b714c9d26556c9366c8",
+      "digest": "e3856e7a8e382898afb18d62e3e861fb3716657b9e39740942ad484cf27122d2"
     },
     {
       "url": "https://investors.guardanthealth.com/press-releases/press-releases/2026/Guardant-Health-Reports-Second-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance/default.aspx",
-      "previous_digest": "136e3442983c63e7cb9a8da30de1534c3bb4cbd32af9e78835b7f07885c69aa4",
-      "digest": "d9b2742c29d14dad5aab4b735bab5879b947477eb279fd97e7d43f2018404ce3"
+      "previous_digest": "d9b2742c29d14dad5aab4b735bab5879b947477eb279fd97e7d43f2018404ce3",
+      "digest": "511f4e82cb5065a6600f2be59ebd5cf4af7c78be1bc39c048f5c88ef826e51be"
     },
     {
       "url": "https://investors.tempus.com/news-releases/news-release-details/tempus-reports-second-quarter-2026-results",
-      "previous_digest": "74fadee4cedf15c43444a71ad43fed93611d05d6de74a12081b46059f65f5fb1",
-      "digest": "805e97c4def0c5b88a8df896e9be69e80346bbee1fc30aedff7aefbc8ef8f69e"
+      "previous_digest": "805e97c4def0c5b88a8df896e9be69e80346bbee1fc30aedff7aefbc8ef8f69e",
+      "digest": "d601ad27b1168e40f286cccd87ac0e87ac6adc03a6edde15a23db5033174918b"
     }
   ],
   "sources": [
@@ -49,7 +49,7 @@
       "url": "https://ir.questdiagnostics.com/financial-info/annual-reports/default.aspx",
       "final_url": "https://ir.questdiagnostics.com/financial-info/annual-reports/default.aspx",
       "status": 200,
-      "digest": "0097862ac26cc1984a53ac09ee6a216d1dba0b592304f84fd28474196a3df234",
+      "digest": "e329c168700c88f4caca5ef62b1be14fe525bcbad1932a880a37b3730465c5d9",
       "evidence_preview": [
         "Skip to main content | https://ir.questdiagnostics.com/financial-info/annual-reports/default.aspx#main-content",
         "Skip to main content | https://ir.questdiagnostics.com/financial-info/annual-reports/default.aspx#maincontent",
@@ -65,16 +65,16 @@
         "Quarterly Results | https://ir.questdiagnostics.com/financial-info/quarterly-results/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "4cc7db9e48d8d1550bd25d5a4f493c0661793da636b0cebea4c774dd5f1ab5a5",
+      "previous_digest": "0097862ac26cc1984a53ac09ee6a216d1dba0b592304f84fd28474196a3df234",
       "error": null
     },
     {
       "url": "https://ir.questdiagnostics.com/events-and-presentations/default.aspx",
       "final_url": "https://ir.questdiagnostics.com/events-and-presentations/default.aspx",
       "status": 200,
-      "digest": "097b3d839bf6d3180b5cd6f3cd783f2823f83a9a4b47e22ce709428f381b9f11",
+      "digest": "ca789c11b4e69c196501f8ad72f6ca951a9dd8313ddb358891d0f8afeb2706f9",
       "evidence_preview": [
         "Skip to main content | https://ir.questdiagnostics.com/events-and-presentations/default.aspx#main-content",
         "Skip to main content | https://ir.questdiagnostics.com/events-and-presentations/default.aspx#maincontent",
@@ -90,9 +90,9 @@
         "Quarterly Results | https://ir.questdiagnostics.com/financial-info/quarterly-results/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "eea811ad8eb86a04e1f351334c1f05050f931e9c8bf0952b3e8d139a0318b61d",
+      "previous_digest": "097b3d839bf6d3180b5cd6f3cd783f2823f83a9a4b47e22ce709428f381b9f11",
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "status": null,
       "digest": "9d3b7e52c5e1a46ecd5a1e74527654959c5fc050950468c3c4365c0808a28583",
       "previous_digest": "9d3b7e52c5e1a46ecd5a1e74527654959c5fc050950468c3c4365c0808a28583",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "evidence_preview": [
         "Skip to main navigation | https://ir.labcorp.com/financials/sec-filings#main-menu",
@@ -126,7 +126,7 @@
       "status": null,
       "digest": "1dbfd16b1cd916fd7b940ea3735140fa6084cd70e10df0add0a4feed3ae9a371",
       "previous_digest": "1dbfd16b1cd916fd7b940ea3735140fa6084cd70e10df0add0a4feed3ae9a371",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "evidence_preview": [
         "Skip to main navigation | https://ir.labcorp.com/news-and-events/recent-past-presentations#main-menu",
@@ -165,7 +165,7 @@
         "Board of Directors | https://investors.sonichealthcare.com/corporate-governance/?page=board-of-directors"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "previous_digest": "2f853231a2a2073a17d0741025b4d93ec0bf26b6a29b20a7a5b4e948aff6d404",
       "error": null
@@ -174,7 +174,7 @@
       "url": "https://www.eurofins.com/investors/reports-and-presentations/",
       "final_url": "https://www.eurofins.com:443/en/investors/reports-and-presentations/",
       "status": 200,
-      "digest": "913e22dac17a26e13ff07bf160f5623e5707cde6f583eaed86682453ae2bfdbe",
+      "digest": "63d7cce8bfb9d0b2dbd0771bea9b8154edaaeda7207b8fc609da88c4f1dd297a",
       "evidence_preview": [
         "BioPharma Product Testing | https://www.eurofins.com:443/en/biopharma-services/biopharma-product-testing/",
         "BioPharma Discovery Services &amp; Products | https://www.eurofins.com:443/en/biopharma-services/biopharma-discovery/",
@@ -190,16 +190,16 @@
         "Softlines & Hardlines | https://www.eurofins.com:443/en/consumer-product-testing/softlines-hardlines/"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "34abf8e35464abf827e613bebf6997b6179bd6104b8d480a17b8c0dfd419bf3a",
+      "previous_digest": "913e22dac17a26e13ff07bf160f5623e5707cde6f583eaed86682453ae2bfdbe",
       "error": null
     },
     {
       "url": "https://investor.natera.com/financials/quarterly-results/default.aspx",
       "final_url": "https://investor.natera.com/financials/quarterly-results/default.aspx",
       "status": 200,
-      "digest": "2863d9f5a73e591676e1cd7470709a2922c25b2181550d3dbb7eccd7ea5e37c4",
+      "digest": "37790db5c49e9c79e7d6a14235b4566d71870b425734587bacfb22d7deab3da7",
       "evidence_preview": [
         "Skip to main content | https://investor.natera.com/financials/quarterly-results/default.aspx#main-content",
         "Overview | https://investor.natera.com/overview/default.aspx",
@@ -215,9 +215,9 @@
         "Quarterly Results | https://investor.natera.com/financials/quarterly-results/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "b41977e91a9bf0dfb644c293780c0f1e4a855e0a83017f79cafa54e6d77bcc7d",
+      "previous_digest": "2863d9f5a73e591676e1cd7470709a2922c25b2181550d3dbb7eccd7ea5e37c4",
       "error": null
     },
     {
@@ -240,7 +240,7 @@
         "Governance | https://investors.guardanthealth.com/governance/governance-documents/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "previous_digest": "ce860aa507d3e9383f9e8c3b16f92393ee723bebb1b3e7b656c68ab20ab1f290",
       "error": null
@@ -249,7 +249,7 @@
       "url": "https://investors.tempus.com/financials/financial-information",
       "final_url": "https://investors.tempus.com/financials/financial-information/",
       "status": 200,
-      "digest": "9be849dd8fdb5fce5833e4430126e5d59947865f70f8afcb8dec57f3bee27cf3",
+      "digest": "cdfdbe5cd6ac9749d81451d321a792bce87fcfdc132d9560ac52cf46d58a0c24",
       "evidence_preview": [
         "Skip to main content | https://investors.tempus.com/financials/financial-information/#main-content",
         "Overview | https://investors.tempus.com/overview/default.aspx",
@@ -265,9 +265,9 @@
         "Governance Documents | https://investors.tempus.com/governance/governance-documents/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "cdba062f51ad806d3ce34644712feb3ad15b6693f7e5e15a5008e086bc07254f",
+      "previous_digest": "9be849dd8fdb5fce5833e4430126e5d59947865f70f8afcb8dec57f3bee27cf3",
       "error": null
     },
     {
@@ -276,7 +276,7 @@
       "status": null,
       "digest": "febb4d5f0990f16786d94dd0f1721601a22263a38f5ae91d93fee370f5e7f68e",
       "previous_digest": "febb4d5f0990f16786d94dd0f1721601a22263a38f5ae91d93fee370f5e7f68e",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "evidence_preview": [
         "Part I - Financial Information | https://www.sec.gov/Archives/edgar/data/1800/000162828026028357/abt-20260331.htm#if454735e94df41c3a44babbae82e9fc7_10",
@@ -301,7 +301,7 @@
       "status": null,
       "digest": "5eb6944972a85db299c41eb05bea5709bb0c41efaa2398d6ef13ef99c339bafa",
       "previous_digest": "5eb6944972a85db299c41eb05bea5709bb0c41efaa2398d6ef13ef99c339bafa",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "evidence_preview": [
         "Ordering &amp; Results | https://www.mayocliniclabs.com/order-tests",
@@ -326,7 +326,7 @@
       "status": null,
       "digest": "64b197c8c8455ba7623532e4c174dc676c606115d1cf6c2f67904a06371c5f94",
       "previous_digest": "64b197c8c8455ba7623532e4c174dc676c606115d1cf6c2f67904a06371c5f94",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "evidence_preview": [
         "Cookies Policy | https://careers.questdiagnostics.com/en-US/cookie-notice",
@@ -349,7 +349,7 @@
       "url": "https://www.eurofins.com/en/media-centre/press-releases/eurofins-agrees-to-acquire-element-materials-technology-s-life-sciences-testing-services-business-in-north-america/",
       "final_url": "https://www.eurofins.com/en/media-centre/press-releases/eurofins-agrees-to-acquire-element-materials-technology-s-life-sciences-testing-services-business-in-north-america/",
       "status": 200,
-      "digest": "3346ad9de92df1f01e1a4561435b2a01ccdc30b9c6ee7b714c9d26556c9366c8",
+      "digest": "e3856e7a8e382898afb18d62e3e861fb3716657b9e39740942ad484cf27122d2",
       "evidence_preview": [
         "BioPharma Product Testing | https://www.eurofins.com/en/biopharma-services/biopharma-product-testing/",
         "BioPharma Discovery Services &amp; Products | https://www.eurofins.com/en/biopharma-services/biopharma-discovery/",
@@ -365,9 +365,9 @@
         "Softlines & Hardlines | https://www.eurofins.com/en/consumer-product-testing/softlines-hardlines/"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "0615331e9a168bd042c4a6102cca881aeb7ed7564542f017ff08eaa0ab178073",
+      "previous_digest": "3346ad9de92df1f01e1a4561435b2a01ccdc30b9c6ee7b714c9d26556c9366c8",
       "error": null
     },
     {
@@ -390,7 +390,7 @@
         "Quarterly Results | https://investor.natera.com/financials/quarterly-results/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": false,
       "previous_digest": "bb24e52ecaa6ddd4a6672248dca5e169fe97d098637a980f3fc8437a99338c3c",
       "error": null
@@ -399,7 +399,7 @@
       "url": "https://investors.guardanthealth.com/press-releases/press-releases/2026/Guardant-Health-Reports-Second-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance/default.aspx",
       "final_url": "https://investors.guardanthealth.com/press-releases/press-releases/2026/Guardant-Health-Reports-Second-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance/default.aspx",
       "status": 200,
-      "digest": "d9b2742c29d14dad5aab4b735bab5879b947477eb279fd97e7d43f2018404ce3",
+      "digest": "511f4e82cb5065a6600f2be59ebd5cf4af7c78be1bc39c048f5c88ef826e51be",
       "evidence_preview": [
         "Skip to main content | https://investors.guardanthealth.com/press-releases/press-releases/2026/Guardant-Health-Reports-Second-Quarter-2026-Financial-Results-and-Increases-2026-Revenue-Guidance/default.aspx#main-content",
         " | https://investors.guardanthealth.com/",
@@ -415,16 +415,16 @@
         "Governance | https://investors.guardanthealth.com/governance/governance-documents/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "136e3442983c63e7cb9a8da30de1534c3bb4cbd32af9e78835b7f07885c69aa4",
+      "previous_digest": "d9b2742c29d14dad5aab4b735bab5879b947477eb279fd97e7d43f2018404ce3",
       "error": null
     },
     {
       "url": "https://investors.tempus.com/news-releases/news-release-details/tempus-reports-second-quarter-2026-results",
       "final_url": "https://investors.tempus.com/news/News/default.aspx",
       "status": 200,
-      "digest": "805e97c4def0c5b88a8df896e9be69e80346bbee1fc30aedff7aefbc8ef8f69e",
+      "digest": "d601ad27b1168e40f286cccd87ac0e87ac6adc03a6edde15a23db5033174918b",
       "evidence_preview": [
         "Skip to main content | https://investors.tempus.com/news/News/default.aspx#main-content",
         "Overview | https://investors.tempus.com/overview/default.aspx",
@@ -440,9 +440,9 @@
         "Governance Documents | https://investors.tempus.com/governance/governance-documents/default.aspx"
       ],
       "header_profile": "research",
-      "checked_at": "2026-12-14T16:01:16Z",
+      "checked_at": "2026-12-21T07:36:26Z",
       "changed": true,
-      "previous_digest": "74fadee4cedf15c43444a71ad43fed93611d05d6de74a12081b46059f65f5fb1",
+      "previous_digest": "805e97c4def0c5b88a8df896e9be69e80346bbee1fc30aedff7aefbc8ef8f69e",
       "error": null
     }
   ],
