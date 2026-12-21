@@ -1,7 +1,7 @@
 {
   "provider": "Quest article-summary pipeline",
   "model": "gpt-5-chat-latest",
-  "updated_at": "2026-12-20T22:04:20.671793+00:00",
+  "updated_at": "2026-12-21T01:33:53.817592+00:00",
   "news_generated_at": "2026-12-21T03:26:45.651906+05:30",
   "news_item_count": 533,
   "summary_count": 533,
@@ -9,7 +9,7 @@
   "instant_feed_brief_count": 531,
   "remaining_unsummarized": 0,
   "generated_this_run": 0,
-  "instant_briefs_added_this_run": 1,
+  "instant_briefs_added_this_run": 0,
   "unavailable_this_run": 0,
   "summary_policy": "Every new article receives an immediate feed-grounded brief; content-aware ChatGPT enrichment replaces the brief when verified article content is available.",
   "summaries": {
