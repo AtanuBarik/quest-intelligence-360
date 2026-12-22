@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T09:27:44Z",
+  "generated_at": "2026-12-22T09:24:31Z",
   "refresh_cadence": "daily",
   "change_policy": "Per-competitor last_updated_at changes only when normalized monitored information changes.",
   "processing": "Deterministic public-web extraction; no paid LLM/API key required.",
   "changed_competitors": [
-    "pathgroup"
+    "labcorp",
+    "natera"
   ],
   "competitors": [
     {
       "id": "quest",
       "name": "Quest Diagnostics",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "Quest Diagnostics serves half the physicians and hospitals in the United States and one in three American adults each year, and our nearly 57,000 employees work together to deliver diagnostic insights that inspire…"
@@ -100,27 +101,52 @@
     {
       "id": "labcorp",
       "name": "Labcorp",
-      "last_checked_at": "2026-12-21T09:27:44Z",
-      "refresh_status": "partial",
+      "last_checked_at": "2026-12-22T09:24:31Z",
+      "refresh_status": "ok",
       "verified_fields": {
         "employees": "The company's nearly 71,000 employees serve clients in approximately 100 countries, provided support for more than 85% of the new drugs and therapeutic products approved by the FDA in 2025 and performed more than 750…"
       },
       "latest_developments": [],
       "official_signals": [
+        "Ballad Health, Labcorp Enhancing Regional Laboratory Services",
         "Diagnostic Reference & Specialty Labs",
         "Labcorp (NYSE: LH) is a global leader of innovative and comprehensive laboratory services that helps doctors, hospitals, pharmaceutical companies, researchers and patients make clear and confident decisions.",
-        "Online Services User Agreement",
-        "The company's nearly 71,000 employees serve clients in approximately 100 countries, provided support for more than 85% of the new drugs and therapeutic products approved by the FDA in 2025 and performed more than 750 million tests for patients around the world.",
-        "We provide insights and advance science to improve health and improve lives through our unparalleled diagnostics and drug development laboratory capabilities."
+        "Labcorp Acquires MLM Medical Labs, Expanding Global Central Laboratory and Biomarker Capabilities for Clinical Trials",
+        "Labcorp Announces Agreement to Acquire Select Assets of MAKO Medical, Expanding Access to Comprehensive Diagnostic Testing and Laboratory Services",
+        "Labcorp Announces Definitive Agreement to Acquire Millennium Health",
+        "Labcorp Announces FDA Approval of Companion Diagnostic Supporting Patients with Advanced Melanoma",
+        "Labcorp Biopharma Lab Services",
+        "Labcorp Completes Acquisition of Millennium Health",
+        "Labcorp Enters into Agreement with OPKO Health to Acquire Select Assets of BioReference Health",
+        "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
+        "Labcorp Launches FDA-Approved PTEN Companion Diagnostic for Prostate Cancer",
+        "Labcorp Launches Next Generation of Labcorp Global Trial Connect™ to Help Sponsors and Investigator Sites Navigate Clinical Trial Complexity",
+        "Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance",
+        "Labcorp and Arianna Huffington's Thrive Global Collaborate to Launch Thrive 5 Health Test",
+        "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents",
+        "Labcorp and NACHC Launch Strategic Alliance to Strengthen Health Center Leadership and Advance Community Health",
+        "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury",
+        "Labcorp to Offer First FDA-Cleared Blood Test to Detect Alzheimer's Disease Pathology in Both Primary and Specialty Care Settings",
+        "Labcorp, Charles River and FDA Announce Research Collaboration to Advance Preclinical Methods for Evaluating Drug Abuse Potential"
       ],
       "source_status": [
         {
           "label": "Labcorp news releases",
           "url": "https://ir.labcorp.com/news-and-events/news-releases",
           "kind": "news",
-          "status": "error",
-          "error": "Unable to fetch https://ir.labcorp.com/news-and-events/news-releases: HTTP Error 403: Forbidden",
-          "signals": []
+          "status": "ok",
+          "signals": [
+            "Labcorp Biopharma Lab Services",
+            "Ballad Health, Labcorp Enhancing Regional Laboratory Services",
+            "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents",
+            "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
+            "Labcorp Announces Agreement to Acquire Select Assets of MAKO Medical, Expanding Access to Comprehensive Diagnostic Testing and Laboratory Services",
+            "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury",
+            "Labcorp Completes Acquisition of Millennium Health",
+            "Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance",
+            "Labcorp Announces Definitive Agreement to Acquire Millennium Health",
+            "Waters and Labcorp to Expand Access to Cervical Cancer Screening with the Most Comprehensive FDA-Approved HPV Testing Option Beginning in Late 2026"
+          ]
         },
         {
           "label": "Corporate facts",
@@ -136,12 +162,10 @@
           ]
         }
       ],
-      "errors": [
-        "Unable to fetch https://ir.labcorp.com/news-and-events/news-releases: HTTP Error 403: Forbidden"
-      ],
-      "content_hash": "25b2912b77db9a8dca8823822b34bb53801f27697b9df40dd25e3154e0584c83",
-      "last_updated_at": "2026-12-19T08:22:48Z",
-      "change_detected": false,
+      "errors": [],
+      "content_hash": "d4fa0beb35307bab926d73c9570779a5ac82c201a9577a954da54bce53c946e1",
+      "last_updated_at": "2026-12-22T09:24:31Z",
+      "change_detected": true,
       "changes": {
         "added": [],
         "removed": [],
@@ -164,7 +188,7 @@
     {
       "id": "arup",
       "name": "ARUP Laboratories",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -253,7 +277,7 @@
     {
       "id": "mayo",
       "name": "Mayo Clinic Laboratories",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [
@@ -326,7 +350,7 @@
     {
       "id": "bioreference",
       "name": "BioReference Health",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -408,7 +432,7 @@
     {
       "id": "sonic",
       "name": "Sonic Healthcare USA",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -489,7 +513,7 @@
     {
       "id": "cleveland",
       "name": "Cleveland Clinic Laboratories",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -578,7 +602,7 @@
     {
       "id": "neogenomics",
       "name": "NeoGenomics Laboratories",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -658,7 +682,7 @@
     {
       "id": "eurofins",
       "name": "Eurofins",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -736,7 +760,7 @@
     {
       "id": "guardant",
       "name": "Guardant Health",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -795,7 +819,7 @@
     {
       "id": "natera",
       "name": "Natera",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -812,11 +836,11 @@
         "Identify the cause of complex or undiagnosed conditions through genetic testing",
         "Learn how the definitive MRD platform can support your program.",
         "Medicare Expands Coverage for Signatera™ MRD Test in Hepatocellular Carcinoma",
+        "NCCN Expands Role of Tumor-Informed ctDNA-MRD Testing in Guidelines for Lymphoma and Pancreatic Cancer",
         "Natera Announces Clinical Collaboration with Incyte on Interventional Phase II Study in Colorectal Cancer",
         "Natera and KSQ Therapeutics Collaborate on Phase I/II KSQ-004EX Study, Leveraging Natera’s Signatera™ Test for Treatment Response Monitoring",
         "Natera’s ASH Program Adds to Growing Evidence on MRD Utility in Lymphoma",
         "Science-driven genetic testing to help inform important health care decisions.",
-        "Signatera™ Genome with Phased and Structural Variants Highlighted in ESMO Presidential Symposium, Supporting the Critical Role of MRD-Guided Treatment in Bladder Cancer",
         "Signatera™ in Head and Neck Cancer: Three New Publications Demonstrate Strong Clinical Performance and Actionability",
         "The tests described have been developed and their performance characteristics determined by the CLIA-certified laboratory performing the test.",
         "The tests have not been cleared or approved by the US Food and Drug Administration (FDA)."
@@ -852,9 +876,9 @@
         }
       ],
       "errors": [],
-      "content_hash": "52e846a515e19ddd1806bc001677d30c9132304d4b5b7f096bcf6c4095ded6f9",
-      "last_updated_at": "2026-12-16T13:40:30Z",
-      "change_detected": false,
+      "content_hash": "fc5fc09bce8e995eb30e5aa07e6828eee9a9acdab5575efd6d950b5f56f5a307",
+      "last_updated_at": "2026-12-22T09:24:31Z",
+      "change_detected": true,
       "changes": {
         "added": [],
         "removed": [],
@@ -876,7 +900,7 @@
     {
       "id": "exact",
       "name": "Exact Sciences (Abbott)",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -936,7 +960,7 @@
     {
       "id": "pathgroup",
       "name": "PathGroup",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -960,7 +984,7 @@
       "errors": [],
       "content_hash": "75855d85e3060a7517d926891eda42a4cfa0584db561d203193ef462b805af28",
       "last_updated_at": "2026-12-21T09:27:44Z",
-      "change_detected": true,
+      "change_detected": false,
       "changes": {
         "added": [],
         "removed": [],
@@ -982,7 +1006,7 @@
     {
       "id": "healthtrackrx",
       "name": "HealthTrackRx",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -1061,7 +1085,7 @@
     {
       "id": "tempus",
       "name": "Tempus AI",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -1116,7 +1140,7 @@
     {
       "id": "genedx",
       "name": "GeneDx",
-      "last_checked_at": "2026-12-21T09:27:44Z",
+      "last_checked_at": "2026-12-22T09:24:31Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -1148,7 +1172,7 @@
           "url": "https://ir.genedx.com/news-releases",
           "kind": "news",
           "status": "error",
-          "error": "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 403: Forbidden",
+          "error": "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 404: Not Found",
           "signals": []
         },
         {
@@ -1171,7 +1195,7 @@
         }
       ],
       "errors": [
-        "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 403: Forbidden"
+        "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 404: Not Found"
       ],
       "content_hash": "ef7d93f25158fef428288c64f9d2664b4ea34ab302bb6b4a841edc2fb0754c2e",
       "last_updated_at": "2026-09-23T07:54:53Z",
