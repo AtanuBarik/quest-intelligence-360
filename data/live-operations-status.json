@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:37:36.218632+00:00",
+  "generated_at": "2026-12-23T07:22:00.797053+00:00",
   "overall_status": "healthy",
   "errors": [],
   "sources": {
@@ -15,8 +15,8 @@
     },
     "laboratory_news": {
       "status": "ready",
-      "updated_at": "2026-12-22T06:31:34.073462+05:30",
-      "records": 534
+      "updated_at": "2026-12-23T12:04:59.911497+05:30",
+      "records": 538
     },
     "social_intelligence": {
       "status": "ready",
