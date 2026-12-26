@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T09:22:08Z",
+  "generated_at": "2026-12-26T08:55:50Z",
   "refresh_cadence": "daily",
   "change_policy": "Per-competitor last_updated_at changes only when normalized monitored information changes.",
   "processing": "Deterministic public-web extraction; no paid LLM/API key required.",
@@ -12,7 +12,7 @@
     {
       "id": "quest",
       "name": "Quest Diagnostics",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "partial",
       "verified_fields": {
         "employees": "Quest Diagnostics serves half the physicians and hospitals in the United States and one in three American adults each year, and our nearly 57,000 employees work together to deliver diagnostic insights that inspire…"
@@ -101,52 +101,27 @@
     {
       "id": "labcorp",
       "name": "Labcorp",
-      "last_checked_at": "2026-12-25T09:22:08Z",
-      "refresh_status": "ok",
+      "last_checked_at": "2026-12-26T08:55:50Z",
+      "refresh_status": "partial",
       "verified_fields": {
         "employees": "The company's nearly 71,000 employees serve clients in approximately 100 countries, provided support for more than 85% of the new drugs and therapeutic products approved by the FDA in 2025 and performed more than 750…"
       },
       "latest_developments": [],
       "official_signals": [
-        "Ballad Health, Labcorp Enhancing Regional Laboratory Services",
         "Diagnostic Reference & Specialty Labs",
         "Labcorp (NYSE: LH) is a global leader of innovative and comprehensive laboratory services that helps doctors, hospitals, pharmaceutical companies, researchers and patients make clear and confident decisions.",
-        "Labcorp Acquires MLM Medical Labs, Expanding Global Central Laboratory and Biomarker Capabilities for Clinical Trials",
-        "Labcorp Announces Agreement to Acquire Select Assets of MAKO Medical, Expanding Access to Comprehensive Diagnostic Testing and Laboratory Services",
-        "Labcorp Announces Definitive Agreement to Acquire Millennium Health",
-        "Labcorp Announces FDA Approval of Companion Diagnostic Supporting Patients with Advanced Melanoma",
-        "Labcorp Biopharma Lab Services",
-        "Labcorp Completes Acquisition of Millennium Health",
-        "Labcorp Enters into Agreement with OPKO Health to Acquire Select Assets of BioReference Health",
-        "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
-        "Labcorp Launches Next Generation of Labcorp Global Trial Connect™ to Help Sponsors and Investigator Sites Navigate Clinical Trial Complexity",
-        "Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance",
-        "Labcorp and Arianna Huffington's Thrive Global Collaborate to Launch Thrive 5 Health Test",
-        "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents",
-        "Labcorp and NACHC Launch Strategic Alliance to Strengthen Health Center Leadership and Advance Community Health",
-        "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury",
-        "Labcorp to Offer First FDA-Cleared Blood Test to Detect Alzheimer's Disease Pathology in Both Primary and Specialty Care Settings",
-        "Labcorp, Charles River and FDA Announce Research Collaboration to Advance Preclinical Methods for Evaluating Drug Abuse Potential",
-        "Myriad Genetics and Labcorp Announce Definitive Agreement for Myriad to Sell Prenatal Health Testing Business to Labcorp"
+        "Online Services User Agreement",
+        "The company's nearly 71,000 employees serve clients in approximately 100 countries, provided support for more than 85% of the new drugs and therapeutic products approved by the FDA in 2025 and performed more than 750 million tests for patients around the world.",
+        "We provide insights and advance science to improve health and improve lives through our unparalleled diagnostics and drug development laboratory capabilities."
       ],
       "source_status": [
         {
           "label": "Labcorp news releases",
           "url": "https://ir.labcorp.com/news-and-events/news-releases",
           "kind": "news",
-          "status": "ok",
-          "signals": [
-            "Labcorp Biopharma Lab Services",
-            "Ballad Health, Labcorp Enhancing Regional Laboratory Services",
-            "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents",
-            "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
-            "Labcorp Announces Agreement to Acquire Select Assets of MAKO Medical, Expanding Access to Comprehensive Diagnostic Testing and Laboratory Services",
-            "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury",
-            "Labcorp Completes Acquisition of Millennium Health",
-            "Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance",
-            "Labcorp Announces Definitive Agreement to Acquire Millennium Health",
-            "Waters and Labcorp to Expand Access to Cervical Cancer Screening with the Most Comprehensive FDA-Approved HPV Testing Option Beginning in Late 2026"
-          ]
+          "status": "error",
+          "error": "Unable to fetch https://ir.labcorp.com/news-and-events/news-releases: HTTP Error 403: Forbidden",
+          "signals": []
         },
         {
           "label": "Corporate facts",
@@ -162,9 +137,11 @@
           ]
         }
       ],
-      "errors": [],
-      "content_hash": "4ef847644d7e4dfc86e50e4af08fb6465a97135ea750318819636dbe0c4ebb3f",
-      "last_updated_at": "2026-12-25T09:22:08Z",
+      "errors": [
+        "Unable to fetch https://ir.labcorp.com/news-and-events/news-releases: HTTP Error 403: Forbidden"
+      ],
+      "content_hash": "25b2912b77db9a8dca8823822b34bb53801f27697b9df40dd25e3154e0584c83",
+      "last_updated_at": "2026-12-26T08:55:50Z",
       "change_detected": true,
       "changes": {
         "added": [],
@@ -188,8 +165,8 @@
     {
       "id": "arup",
       "name": "ARUP Laboratories",
-      "last_checked_at": "2026-12-25T09:22:08Z",
-      "refresh_status": "partial",
+      "last_checked_at": "2026-12-26T08:55:50Z",
+      "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
       "official_signals": [
@@ -252,10 +229,7 @@
           ]
         }
       ],
-      "errors": [
-        "Unable to fetch https://www.aruplab.com/newsroom: <urlopen error timed out>",
-        "Unable to fetch https://www.aruplab.com/newsroom/media/corporate: <urlopen error timed out>"
-      ],
+      "errors": [],
       "content_hash": "9c808a9eed3604497af28390d01b74abbc20139bd56da0de66a7e11023c68f19",
       "last_updated_at": "2026-08-07T08:29:04Z",
       "change_detected": false,
@@ -280,7 +254,7 @@
     {
       "id": "mayo",
       "name": "Mayo Clinic Laboratories",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [
@@ -353,7 +327,7 @@
     {
       "id": "bioreference",
       "name": "BioReference Health",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -435,7 +409,7 @@
     {
       "id": "sonic",
       "name": "Sonic Healthcare USA",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -516,7 +490,7 @@
     {
       "id": "cleveland",
       "name": "Cleveland Clinic Laboratories",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -605,7 +579,7 @@
     {
       "id": "neogenomics",
       "name": "NeoGenomics Laboratories",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -685,7 +659,7 @@
     {
       "id": "eurofins",
       "name": "Eurofins",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -763,7 +737,7 @@
     {
       "id": "guardant",
       "name": "Guardant Health",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -822,7 +796,7 @@
     {
       "id": "natera",
       "name": "Natera",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -903,7 +877,7 @@
     {
       "id": "exact",
       "name": "Exact Sciences (Abbott)",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -963,30 +937,73 @@
     {
       "id": "pathgroup",
       "name": "PathGroup",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
-      "official_signals": [],
+      "official_signals": [
+        "(Nasdaq: GH), a leading precision oncology company, today announced a strategic partnership with PathGroup, one of the nation’s leading partners to physicians, hospitals, and healthcare networks nationwide, to significantly expand the reach of Guardant’s FDA-approved Shield™ blood test.",
+        "Anatomic, Clinical & Molecular Pathology",
+        "As an industry leader, PathGroup provides comprehensive anatomic, clinical and molecular pathology services.",
+        "BOSTON and NASHVILLE – Vistapath, a leader in pathology automation and AI-driven laboratory solutions, announced that PathGroup will deploy its Sentinel AI-powered grossing platform at PathGroup’s centralized laboratory in Nashville, TN.",
+        "BOSTON and NASHVILLE – Vistapath, a leader in pathology automation and AI-driven laboratory solutions, announced that PathGroup will expand its deployment of the Sentinel AI-powered grossing platform to its two Dermatopathology Centers of Excellence: DermPathGroup in Birmingham, AL and Atlanta Dermatopathology (ADPA)…",
+        "Combined with the doctor’s knowledge of a patient’s medical history, PathGroup’s team of specialists provides the most comprehensive diagnostic information from which to determine a course of treatment",
+        "Fast, accurate, clinical pathology services.",
+        "Guardant Health Announces Partnership with PathGroup Bringing Shield Blood Test to 250+ Hospitals and Health Systems in 25 States",
+        "HAMBURG, GERMANY, November 11, — Mindpeak, a global pioneer in AI-powered pathology solutions, today announced a strategic collaboration with PathGroup, a premier provider of anatomic, clinical, molecular and digital pathology services.",
+        "Hematology and Molecular Oncology",
+        "In our mission to provide the highest quality, comprehensive pathology and clinical lab services, PathGroup is proud to offer the following services:",
+        "Morphologic review and interpretation of biopsy material continues to be the backbone of oncology diagnostics, and is the basis on which PathGroup deploys complement technologies to give the clearest, most accurate picture of a patient’s malignancy from original diagnosis to the presence of minimal residual disease.",
+        "MyResults and MyResultsPAP give patients access to their test results quickly and conveniently, 24 hours a day.",
+        "Our staff functions as a partner to physician practices, providing expert laboratory interpretation and consultation for the best in patient care.",
+        "PathGroup Expands Partnership With Vistapath to its Two Dermatopathology Centers of Excellence",
+        "PathGroup Partners with Vistapath to Advance Laboratory Precision and Efficiency with AI-Powered Grossing",
+        "PathGroup is a physician-led, patient-focused organization providing a wide range of anatomic, clinical, and molecular services to hospitals, multi-specialty groups, surgery centers and physician offices since our founding in 1965.",
+        "PathGroup is an industry leader in the rapidly evolving quest to identify and understand disease at the genetic level.",
+        "PathGroup is one of the country’s largest providers of comprehensive women’s health laboratory services.",
+        "PathGroup's digital pathology infrastructure enables real-time collaboration across all pathology subspecialties."
+      ],
       "source_status": [
         {
           "label": "PathGroup news",
           "url": "https://www.pathgroup.com/category/news/",
           "kind": "news",
           "status": "ok",
-          "signals": []
+          "signals": [
+            "PathGroup Expands Partnership With Vistapath to its Two Dermatopathology Centers of Excellence",
+            "BOSTON and NASHVILLE – Vistapath, a leader in pathology automation and AI-driven laboratory solutions, announced that PathGroup will expand its deployment of the Sentinel AI-powered grossing platform to its two Dermatopathology Centers of Excellence: DermPathGroup in Birmingham, AL and Atlanta Dermatopathology (ADPA)…",
+            "The expansion follows PathGroup’s initial rollout of Sentinel units at […]",
+            "PathGroup Partners with Vistapath to Advance Laboratory Precision and Efficiency with AI-Powered Grossing",
+            "BOSTON and NASHVILLE – Vistapath, a leader in pathology automation and AI-driven laboratory solutions, announced that PathGroup will deploy its Sentinel AI-powered grossing platform at PathGroup’s centralized laboratory in Nashville, TN.",
+            "The rollout of twelve Sentinel units will strengthen PathGroup’s commitment to innovation, diagnostic precision, and operational excellence.",
+            "HAMBURG, GERMANY, November 11, — Mindpeak, a global pioneer in AI-powered pathology solutions, today announced a strategic collaboration with PathGroup, a premier provider of anatomic, clinical, molecular and digital pathology services.",
+            "The collaboration marks a significant milestone in the evolution of AI-driven pathology, uniting Mindpeak’s proprietary image analysis technology with PathGroup’s extensive, pathologist-led diagnostic network.",
+            "Guardant Health Announces Partnership with PathGroup Bringing Shield Blood Test to 250+ Hospitals and Health Systems in 25 States",
+            "(Nasdaq: GH), a leading precision oncology company, today announced a strategic partnership with PathGroup, one of the nation’s leading partners to physicians, hospitals, and healthcare networks nationwide, to significantly expand the reach of Guardant’s FDA-approved Shield™ blood test."
+          ]
         },
         {
           "label": "PathGroup company",
           "url": "https://www.pathgroup.com/",
           "kind": "company",
           "status": "ok",
-          "signals": []
+          "signals": [
+            "Pathology Services by PathGroup | Anatomic, Clinical & Molecular Oncology Services",
+            "Anatomic, Clinical & Molecular Pathology",
+            "With more than 240 subspecialty expert pathologists, PathGroup provides comprehensive anatomic, clinical and molecular pathology services, using the latest advancements in digital pathology and AI.",
+            "We provide the highest quality pathology & clinical lab services",
+            "In our mission to provide the highest quality, comprehensive pathology and clinical lab services, PathGroup is proud to offer the following services:",
+            "Hematology and Molecular Oncology",
+            "With advanced digital pathology linking more than 240 subspecialty expert pathologists, PathGroup’s anatomic laboratory provides a full range of professional and technical services, operating 24 hours a day, 365 days per year.",
+            "PathGroup’s clinical pathology laboratory is committed to personalized, around-the-clock service, with same-day testing available.",
+            "PathGroup is an industry leader in the rapidly evolving quest to identify and understand disease at the genetic level.",
+            "PathGroup's digital pathology infrastructure enables real-time collaboration across all pathology subspecialties."
+          ]
         }
       ],
       "errors": [],
-      "content_hash": "75855d85e3060a7517d926891eda42a4cfa0584db561d203193ef462b805af28",
-      "last_updated_at": "2026-12-25T09:22:08Z",
+      "content_hash": "13ca8f9f5a536d1b002325983971bf0e31e180999fc2fbfb506ff5fff6d2dc85",
+      "last_updated_at": "2026-12-26T08:55:50Z",
       "change_detected": true,
       "changes": {
         "added": [],
@@ -1009,7 +1026,7 @@
     {
       "id": "healthtrackrx",
       "name": "HealthTrackRx",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "ok",
       "verified_fields": {},
       "latest_developments": [],
@@ -1088,7 +1105,7 @@
     {
       "id": "tempus",
       "name": "Tempus AI",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -1143,7 +1160,7 @@
     {
       "id": "genedx",
       "name": "GeneDx",
-      "last_checked_at": "2026-12-25T09:22:08Z",
+      "last_checked_at": "2026-12-26T08:55:50Z",
       "refresh_status": "partial",
       "verified_fields": {},
       "latest_developments": [],
@@ -1175,7 +1192,7 @@
           "url": "https://ir.genedx.com/news-releases",
           "kind": "news",
           "status": "error",
-          "error": "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 404: Not Found",
+          "error": "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 403: Forbidden",
           "signals": []
         },
         {
@@ -1198,7 +1215,7 @@
         }
       ],
       "errors": [
-        "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 404: Not Found"
+        "Unable to fetch https://ir.genedx.com/news-releases: HTTP Error 403: Forbidden"
       ],
       "content_hash": "ef7d93f25158fef428288c64f9d2664b4ea34ab302bb6b4a841edc2fb0754c2e",
       "last_updated_at": "2026-09-23T07:54:53Z",
