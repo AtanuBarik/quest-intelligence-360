@@ -1,20 +1,6 @@
 {
   "runs": [
     {
-      "checked_at": "2026-11-12T10:06:31Z",
-      "competitors_checked": 16,
-      "competitors_changed": [
-        "cleveland"
-      ],
-      "partial_or_failed": [
-        "labcorp",
-        "mayo",
-        "bioreference",
-        "tempus",
-        "genedx"
-      ]
-    },
-    {
       "checked_at": "2026-11-13T09:52:37Z",
       "competitors_checked": 16,
       "competitors_changed": [
@@ -668,6 +654,22 @@
         "quest",
         "labcorp",
         "arup",
+        "mayo",
+        "bioreference",
+        "tempus",
+        "genedx"
+      ]
+    },
+    {
+      "checked_at": "2026-12-28T10:11:19Z",
+      "competitors_checked": 16,
+      "competitors_changed": [
+        "exact",
+        "pathgroup"
+      ],
+      "partial_or_failed": [
+        "quest",
+        "labcorp",
         "mayo",
         "bioreference",
         "tempus",
