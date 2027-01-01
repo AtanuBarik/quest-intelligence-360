@@ -1,8 +1,8 @@
 {
   "provider": "Quest article-summary pipeline",
   "model": "gpt-5-chat-latest",
-  "updated_at": "2027-01-01T18:33:29.685833+00:00",
-  "news_generated_at": "2027-01-01T13:10:59.064032+05:30",
+  "updated_at": "2027-01-01T20:38:49.102853+00:00",
+  "news_generated_at": "2027-01-02T02:01:57.924460+05:30",
   "news_item_count": 499,
   "summary_count": 499,
   "verified_summary_count": 5,
@@ -13850,6 +13850,18 @@
       "company": "Quest Diagnostics",
       "category": "Other",
       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5",
+      "verification": "feed_metadata_fallback",
+      "summary_tier": "instant_feed_brief",
+      "content_verified": false
+    },
+    "fe648c5ee8cca3ba8216": {
+      "summary": "On Your Side: Quest Diagnostics warns patients about possible data exposure. The item was captured for Quest Diagnostics from KY3 and is dated 23 Dec 2026. For Quest monitoring, this is a market signal involving Quest Diagnostics; the verified article detail should be used before drawing a broader strategic conclusion.",
+      "provider": "Automated feed-grounded brief",
+      "updated_at": "2026-12-23T23:37:56.497276+00:00",
+      "title": "On Your Side: Quest Diagnostics warns patients about possible data exposure",
+      "company": "Quest Diagnostics",
+      "category": "Other",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5",
       "verification": "feed_metadata_fallback",
       "summary_tier": "instant_feed_brief",
       "content_verified": false
